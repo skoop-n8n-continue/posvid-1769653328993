@@ -1,0 +1,46 @@
+# System/Config files
+config.yaml
+.prompt.txt
+.planning_prompt.txt
+.agent_prompt.txt
+.plan.md
+
+# Continue.dev
+.continue/
+
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*

@@ -1,0 +1,41 @@
+{
+  "template_id": "zen-garden-dispensary-v1",
+  "name": "Zen Garden Dispensary Menu Board",
+  "created_at": "2026-01-29T00:00:00Z",
+  "version": "1.0.0",
+  "theme": {
+    "style": "zen-garden",
+    "description": "Premium calming zen garden aesthetic with soft flowing water elements, gentle floating animations. Luxury spa meets modern dispensary. Earth tones: sage green (#98C1A9), warm beige (#F4EAD5, #EDE4D9), soft gold accents (#D4A574).",
+    "colors": ["#EDE4D9", "#F4EAD5", "#98C1A9", "#D4A574", "#4A7043", "#FAF7F2"],
+    "mood": "calming, luxurious, serene, meditative, premium",
+    "tags": ["zen", "garden", "spa", "dispensary", "earth-tones", "gentle", "floating"]
+  },
+  "capabilities": {
+    "min_products": 1,
+    "max_products": 20,
+    "optimal_products": 6,
+    "supports_dynamic_layout": true,
+    "dynamic_stagger": true
+  },
+  "animation": {
+    "duration": 12,
+    "fps": 60,
+    "entrance_duration": 4,
+    "idle_duration": 8,
+    "looping": true,
+    "uses_plugins": ["SplitText", "MotionPathPlugin", "DrawSVGPlugin"]
+  },
+  "assets": {
+    "background": "https://skoop-general.s3.us-east-1.amazonaws.com/n8n_image_gen/background-1769653603545.png",
+    "overlays": [],
+    "icons": [],
+    "svgs": ["assets/greenery-left.svg", "assets/greenery-right.svg", "assets/particle-leaf.svg"],
+    "fonts": ["Playfair Display", "Montserrat"]
+  },
+  "technical": {
+    "resolution": "1920x1080",
+    "performance": "optimized",
+    "browser_compatibility": "all modern",
+    "non_interactive": true
+  }
+}
